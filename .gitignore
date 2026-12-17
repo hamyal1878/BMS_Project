@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+banking.db
+*.db-shm
+*.db-wal
